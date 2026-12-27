@@ -1,0 +1,186 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Weak-Field Chiral Spin Liquid in the Kitaev Honeycomb Model",
+    "description": "We formally prove existence and quantitative spectral, correlation, thermodynamic, and topological properties of the weak-field chiral phase of the spin-1/2 Kitaev honeycomb model in an open neighborhood of the isotropic point (Kx, Ky, Kz) = (1, 1, 1) under simultaneous isotropic Heisenberg exchange J, a uniform magnetic field h = (hx, hy, hz) with hx hy hz ≠ 0, and an optional explicit three-spin chiral coupling κ. Acting directly on the full 2^(2L^2)-dimensional spin Hilbert space of periodic even L × L honeycomb tori without any flux-sector projection (every six-spin hexagonal plaquette operator fails to commute with the Hamiltonian whenever hx hy hz ≠ 0 and L ≥ 2), the Hamiltonian in the Pauli (±1) convention is H = -∑_{⟨ij⟩_a} K_a σ_i^a σ_j^a + J ∑_{⟨ij⟩} ∑_b σ_i^b σ_j^b - ∑_{i,a} h_a σ_i^a - κ ∑_{i,a} σ_{n_a(i)}^a σ_i^{a+2} σ_{n_{a+1}(i)}^{a+1}, with six three-spin terms per unit cell. Write K = max_a K_a > 0, X = K_· / K, λ = (|hx| + |hy| + |hz|)/K, h_Π = hx hy hz, S_X = |S(p_X)| for the common nodal magnitude of S(k) = sin k_1 - sin k_2 + sin(k_2 - k_1) at the Dirac zeros of 1 + (X_x/X_z)e^{ik_1} + (X_y/X_z)e^{ik_2} (so 4 S_{(1,1,1)} = 6√3), q = max{(|J| + ‖h‖_1)/K, (|κ|/K)^{1/3}}, and z = κ/K + g(X) h_Π / K^3. The principal theorem Kitaev.theorem_I establishes a uniform open window radius ρ ∈ (0, 1/80] and a positive Lipschitz cubic response coefficient g on max_a |X_a - 1| < ρ satisfying 611.78 ≤ g(1,1,1) ≤ 612.26, 610.78 ≤ g(X) X_z^2 ≤ 613.26, and 1 ≤ S_X ≤ 3. In the pure magnetic regime (κ = 0), for every fixed C ≥ 0, β > 0, and 0 < η < 1 there exist A, δ > 0 such that whenever 0 < λ < δ, |h_Π| ≥ β (K λ)^3, and |J| ≤ C K λ (including both signs of J and both orientations along every fixed direction v with v_x v_y v_z ≠ 0), the leading gap scale is M = 4 S_X g(X) |h_Π| / K^2 with relative error e = A λ^{1-η} and chirality sign σ = h_Π. More generally, in the mixed regime allowing opposing κ and h_Π that cancel below any fixed order r ∈ [3, 4), for every c > 0, 3 ≤ r < 4, and 0 < τ < 4/r - 1 there exist A, δ > 0 such that 0 < q < δ and |z| ≥ c q^r yield M = 4 K S_X |z|, e = A |z|^τ, and σ = z. For each fixed admissible coupling tuple, there exist C, a > 0 such that on all sufficiently large even tori: (1) the lowest three eigenvalues span a rank-3 projector P with exponential splitting E_3 - E_1 ≤ C K L^2 exp(-a L); (2) the fourth-level gap obeys E_4 - E_3 ≥ M/2 > 0 and |(E_4 - E_3)/M - 1| ≤ e; (3) every operator O supported in a cell ball of radius ⌊L/32⌋ satisfies ‖P O P - w P‖ ≤ C exp(-a L) ‖O‖ for some w ∈ ℂ; (4) every density matrix R in the three-state band obeys |⟨σ_i^b σ_j^{b'}⟩_R - ⟨σ_i^b⟩_R ⟨σ_j^{b'}⟩_R| ≤ C exp(-a d(i,j)); (5) finite-volume band expectations converge to a common periodic state on the infinite plane with a self-adjoint GNS generator having a unique zero-energy vacuum, quadratic-form gap at least M/2, and norm-controlled two-sided resolvent on {z ≠ 0 : Re z < M/2}; (6) a continuous quasi-local unitary path from an explicitly gapped reference Hamiltonian preserves a uniform gap ≥ M/2 along all slowly varying spatial profiles 0 ≤ s_p ≤ 1 with L |s_p - s_q| ≤ 64 d(p,q), and transports microscopic spin strings whose finite-volume covariance recovers the smooth negative-energy Bloch projector P_- with oriented regular-value degree and integrated Berry curvature (2πi)^{-1} ∫ Tr(P_-[∂_1 P_-, ∂_2 P_-]) d^2k both equal to sgn(σ), full even-order Wick limits, a transported three-spin chirality witness, and an infinite-plane Majorana CAR realization on the cyclic spin representation (odd operators on its direct sum); and (7) two pairs of band-preserving Hermitian operators realize the Ising fusion and crossing relations F_a^2 = P, F_a S_a = S_a F_a = S_a, S_a^2 = P + F_a, F_a S_{¬a} = -S_{¬a} F_a ≠ 0, each represented by a Hermitian operator V (VP = PV = F_a or S_a) approximated faster than every inverse power of L by a Hermitian operator Y (‖Y‖ ≤ 1 or √2) supported on a strip of half-width 5⌊√L⌋ + 2 normal to direction a. Finally, differential spectroscopy using only microscopic fourth gaps at κ ± 27 K q^3 estimates 4 K S_X z with error O(K q^{4-η}) (even at z = 0) and certifies the phase and chirality sign directly from finite-volume spectra. Additional corollaries in Solution.lean establish uniqueness and full axis-permutation invariance of g, ordered limits in the isotropic window (6357.8 < 4 S_X g(X) < 6362.8), enlarged exchange powers |J|/K ≤ C λ^a (3/4 < a ≤ 1) and variable-exponent boundary regimes, an isospectral opposite-chirality mirror pair resolved by a single positive three-spin bias, uniform compact-direction bounds, spatially stopped band paths, GNS gap improvement to limsup_{L even}(E_4 - E_3), and momentum-resolved static structure-factor sum rules. Kitaev.theorem_I is proved from first principles in Lean 4.36.0 using only Lean's three standard axioms and is independently verified by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Weak-Field Chiral Spin Liquid in the Kitaev Honeycomb Model",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained formal proof establishing the weak-field chiral phase of the spin-1/2 Kitaev honeycomb model in an open neighborhood of isotropy under simultaneous Heisenberg exchange and an optional explicit three-spin term. The proof combines: (1) sector-free flux penalties and exact fermion-parity counting on even tori yielding three nonperiodic twisted vacua and one periodic single-particle excitation; (2) an exact third-order star resolvent construction using actual flipped-bond energy denominators, integer-verified 14-node quadrature and common/transverse trial columns certifying 611.78 ≤ g(1,1,1) ≤ 612.26, and local-filter Dirac-node Lipschitz continuation to an open exchange window; (3) volume-independent relative form bounds from local excitation counts for arbitrary spin interactions annihilating low-energy shells, finite-step iterative low-mode elimination via common local spin lifts, and residual interpolation yielding uniform gaps for all slowly varying spatial profiles; (4) two-stage spectral transport giving exponential three-state splitting, local indistinguishability, connected spin-correlation decay, and two-sided quasi-local unitary continuation; (5) exact transported spin-string covariances, full even-order Wick limits, infinite-plane cyclic Majorana CAR realization, independent oriented-degree and Berry-curvature Chern-number calculations, transported three-spin chirality witnesses, and strip-localized Ising fusion and crossing operators; and (6) an infinite-plane self-adjoint GNS generator via analytic vectors, together with differential fourth-gap spectroscopy. The complete mathematical roadmap is documented in docs/Proof.md."
+    },
+    {
+      "title": "Anyons in an exactly solved model and beyond",
+      "authors": [
+        {
+          "name": "Alexei Kitaev"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1016/j.aop.2005.10.005",
+      "location": "Annals of Physics 321, 2–111 (2006); arXiv:cond-mat/0506438v3, Sections 1, 4, and 6",
+      "note": "Foundational work introducing the spin-1/2 honeycomb model, its Majorana representation, the gapless phase around isotropy, and the perturbative third-order chiral mass opening in a weak magnetic field. No theorem or perturbative formula from this paper is assumed as an axiom."
+    },
+    {
+      "title": "Flux Phase of the Half-Filled Band",
+      "authors": [
+        {
+          "name": "Elliott H. Lieb"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.73.2158",
+      "location": "Physical Review Letters 73, 2158–2161 (1994)",
+      "note": "Background reference on reflection-positivity selection of the flux-free ground sector on bipartite lattices. All finite-volume flux-penalty bounds used here are proved directly in Lean."
+    },
+    {
+      "title": "Kitaev-Heisenberg Model on a Honeycomb Lattice: Possible Exotic Phases in Iridium Oxides A2IrO3",
+      "authors": [
+        {
+          "name": "Jiří Chaloupka"
+        },
+        {
+          "name": "George Jackeli"
+        },
+        {
+          "name": "Giniyat Khaliullin"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.105.027204",
+      "location": "Physical Review Letters 105, 027204 (2010)",
+      "note": "Physical background introducing the Kitaev–Heisenberg honeycomb Hamiltonian combining bond-directional Kitaev couplings with isotropic Heisenberg exchange. No result from this paper is assumed."
+    },
+    {
+      "title": "Quasiadiabatic continuation of quantum states: The stability of topological ground-state degeneracy and emergent gauge invariance",
+      "authors": [
+        {
+          "name": "M. B. Hastings"
+        },
+        {
+          "name": "Xiao-Gang Wen"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.72.045141",
+      "location": "Physical Review B 72, 045141 (2005)",
+      "note": "Background reference on quasi-adiabatic continuation of gapped ground-state bands. All filter kernels, locality estimates, and band-transport unitaries here are constructed and proved directly in Lean."
+    },
+    {
+      "title": "Automorphic Equivalence within Gapped Phases of Quantum Lattice Systems",
+      "authors": [
+        {
+          "name": "Sven Bachmann"
+        },
+        {
+          "name": "Spyridon Michalakis"
+        },
+        {
+          "name": "Bruno Nachtergaele"
+        },
+        {
+          "name": "Robert Sims"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s00220-011-1380-0",
+      "location": "Communications in Mathematical Physics 309, 835–871 (2012)",
+      "note": "Background reference on spectral-flow automorphisms along uniformly gapped lattice paths. All continuous unitary transport and quasi-locality bounds here are proved directly in Lean."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/kitaev-gap-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization (Zenodo Concept DOI https://doi.org/10.5281/zenodo.25551293) treating the strongly anisotropic z-dominant Abelian regime (four-state toric-code band). It supplies the shared microscopic Pauli conventions, basic spin-matrix and phase-averaged flux-cost routines, and the local Lake interface diagnostic design. All near-isotropic chiral-phase theorems, third-order star certificates, local excitation bounds, effective CAR/Berry/Chern constructions, GNS generator proofs, and Ising strip-fusion theorems in Chiral/ are independent, and no external formalization is imported."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.str-el"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the formal proofs, integer witness verifiers, verification scripts, and documentation.",
+        "prompting_notes": "The author set the microscopic spin-1/2 Kitaev–Heisenberg–field Hamiltonian, the near-isotropic weak-field chiral phase targets (three-state band, exact cubic gap asymptotics with rigorous isotropic enclosure, local indistinguishability, clustering, GNS gap, bulk Chern number, Ising fusion relations, and differential spectroscopy), analytical proof ingredients, and verification constraints (zero sorryAx in proofs, standard three axioms only, and dual-kernel comparison via Lean and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "The principal comparison target Kitaev.theorem_I in Solution.lean and its complete 1,084-module proof closure (Solution.lean and 1,083 modules under Chiral/) are proved, with no proof module importing Challenge.lean. Challenge.lean declares a single private statement slot (requested_statement : Claim.TheoremI) passed directly to theorem_I; this private declaration is absent from Solution.lean and excluded from permitted_axioms. Additional corollaries in Solution.lean and Chiral/ are compiled and axiom-audited locally outside comparator.json.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "Kitaev.theorem_I",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "Microscopic spin operators use the Pauli (±1) convention with Bool.false encoding spin up (so Y|↑⟩ = i|↓⟩) on even L × L honeycomb tori of 2L² spins; each undirected nearest-neighbor bond is counted once, and the three-spin chirality operator has six terms per unit cell. Although levels/E extract sorted real parts of charpoly roots with 1-indexed fallback E A 0 = E A 1 and getD 0 out of range, SpinBand and Road explicitly enforce Hermiticity, Fintype.card (Space L) ≥ 4, and Diagonalizes A D for an orthonormal eigenbasis D, guaranteeing that E A 1, ..., E A 4 are genuine real eigenvalues with exact multiplicity. Likewise, although Bloch.occupied divides by delta, Bloch.chern uses Set.ncard and Mathlib's totalized deriv, Bloch.berry uses a Bochner integral over (-π, π]², and Effective.coefficient / BulkCAR.pairing integrate over normalized Haar measure on Circle × Circle, Effective.line explicitly proves strict positivity delta > 0 on the torus, C^∞ smoothness of every projector entry, a singleton regular north-pole fiber northSet V = {p} with nonzero Jacobian of sign sgn(σ), continuity of curvature V (hence integrability), equality berry V = (chern V : ℝ), and continuity RegularSymbol V. The perturbation scale Input.q uses real exponent 1/3 with Input.energy > 0 required by every theorem hypothesis. The open neighborhood radius ρ ∈ (0, 1/80] and weak-field cutoffs δ > 0 are existential (no practical lower bound on ρ or δ is claimed), while the isotropic cubic coefficient is certified explicitly in [611.78, 612.26] (and 610.78 ≤ g(X) X_z^2 ≤ 613.26 on Window ρ X). At fixed couplings, FiniteBand gives an eventual relative fourth-gap bound along all sufficiently large even sides L = 2(n + 1) without asserting that E_4 - E_3 converges as L → ∞; Claim.Phase.upper_plane (an additional corollary outside comparator.json) improves the infinite-plane GNS gap lower bound from M/2 to limsup_{n → ∞} (E_4 - E_3) without assuming convergence. The Chern number and Ising fusion relations concern the transported effective fermion covariance and microscopic three-state band projectors along the certified quasi-local path. Coordinate planes hx hy hz = 0 at κ = 0, mass cancellations of order O(q^4) or smaller, odd torus periods L, sharp two-particle continuum thresholds on the plane, quantized thermal Hall conductance, and physical braiding of pinned vortices are outside the scope of the claim. Independent integer witness scripts in scripts/ cross-check the quadrature polynomial and sparse column data without being read by any Lean proof."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified directly on this standalone tree on a Linux x86-64 host on 2026-12-27 UTC via scripts/verify.sh (building Challenge, Solution, and all 1,083 Chiral/ modules with full 14,992-declaration interface, 92-declaration axiom, integer witness, and PalomarSubmission static audits) and scripts/compare.sh (Lake Comparator inside bubblewrap with both con-ron --jobs=2 --verified accepting 89,765 exported declarations in 53.483 s and Lean's default kernel accepting the solution in 304.406 s; total 433.700 s, peak sampled process-tree RSS 7.47 GiB). These checks constitute a local self-assessment rather than independent peer review. See docs/Verification.md for full records."
+  },
+  "alignment": {
+    "targets": [
+      "Kitaev.theorem_I"
+    ]
+  }
+}

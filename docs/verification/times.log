@@ -1,0 +1,14 @@
+2026-12-27T15:11:11.964+00:00      0.000 start
+2026-12-27T15:11:12.021+00:00      0.057 con-ron --jobs=2 --verified, SHA-256 ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+2026-12-27T15:11:12.065+00:00      0.101 Resolving dependencies
+2026-12-27T15:11:12.412+00:00      0.448 Building Challenge
+2026-12-27T15:11:16.277+00:00      4.313 Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Kitaev.theorem_I, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+2026-12-27T15:11:24.286+00:00     12.322 Building Solution
+2026-12-27T15:11:28.270+00:00     16.306 Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Kitaev.theorem_I, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+2026-12-27T15:12:27.752+00:00     75.788 Running con-ron kernel on solution
+2026-12-27T15:13:21.235+00:00    129.271 con-ron kernel accepts the solution
+2026-12-27T15:13:21.236+00:00    129.272 Running Lean default kernel on solution
+2026-12-27T15:18:25.642+00:00    433.678 Lean default kernel accepts the solution
+2026-12-27T15:18:25.664+00:00    433.700 samples=866 sampled_max_tree_rss_kib=7836248 sampled_max_single_hwm_kib=7722264
+2026-12-27T15:18:25.664+00:00    433.700 comparator.log SHA-256 4542f8a927641439034184259d1f698cd2935fc3eb05fd76683555e69170c3e2
+2026-12-27T15:18:25.664+00:00    433.700 exit=0 user_s=26.995 sys_s=0.742 max_kib=1632552

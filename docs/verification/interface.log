@@ -1,0 +1,101 @@
+Checked module inventory for all 1084 solution modules.
+The principal theorem reaches 11835 local declarations.
+principal Kitaev.theorem_I
+principal Kitaev.Claim.calibrate
+principal Kitaev.Claim.combined
+principal Kitaev.Claim.uniform
+principal Kitaev.Claim.fixed
+principal Kitaev.Claim.spectroscopy
+principal Kitaev.Claim.Mixed.contrast_estimate
+additional Kitaev.Claim.probe_coefficient
+additional Kitaev.Claim.probe_phase
+additional Kitaev.Claim.spinH_transpose
+additional Kitaev.Claim.isospectral
+additional Kitaev.Claim.single_bias
+additional Kitaev.Claim.observed_limit
+additional Kitaev.Claim.unique_coefficient
+additional Kitaev.Claim.opposite_signs
+additional Kitaev.Claim.larger_exchange
+additional Kitaev.Claim.response_family
+additional Kitaev.Claim.isotropic_family
+additional Kitaev.Claim.cancellation_family
+additional Kitaev.Claim.FiniteBand.limsup
+additional Kitaev.Claim.slow_gap
+additional Kitaev.Claim.broken_flux
+principal Kitaev.WeakSpin.field_theorem
+principal Kitaev.WeakSpin.magnetic_theorem
+principal Kitaev.WeakSpin.direction_theorem
+principal Kitaev.WeakSpin.field_scale
+additional Kitaev.WeakSpin.spin_phase
+principal Kitaev.Shell.low_relative
+principal Kitaev.FinalStep.Segment.finish
+principal Kitaev.Schedule.Plan.estimate
+principal Kitaev.Schedule.Plan.full_drive
+principal Kitaev.Schedule.small_drive
+principal Kitaev.Thermal.Drive.reduce
+principal Kitaev.PlaneSpin.fieldMass_certified
+principal Kitaev.PlaneSpin.fieldMass_lip
+principal Kitaev.PlaneSpin.Orbit.calibrated_star
+principal Kitaev.Defect.Plane.isotropic_result
+principal Kitaev.Defect.Spokes.cross_physical
+principal Kitaev.Defect.Spokes.sharp
+principal Kitaev.Defect.Plane.spoke_value
+principal Kitaev.Defect.Plane.spoke_mass
+principal Kitaev.WeakSpin.Around.spoke
+principal Kitaev.WeakSpin.Chosen.transport
+principal Kitaev.WeakSpin.Chosen.wick_limit
+principal Kitaev.WeakSpin.Chosen.full_wick
+principal Kitaev.BulkCAR.Carries.lift
+principal Kitaev.BulkCAR.spinCAR
+principal Kitaev.Ribbon.Basis3.ising
+principal Kitaev.Ribbon.loops_of
+principal Kitaev.Ribbon.Loops.fusion
+principal Kitaev.Berry.integral_sign
+principal Kitaev.Berry.integral_degree
+principal Kitaev.Triad.signed_bound
+additional Kitaev.Claim.Phase.readout
+principal Kitaev.Effective.line_of_mass
+principal Kitaev.SpinLimit.common
+principal Kitaev.GNS.selfAdjoint
+principal Kitaev.GNS.periodic_of
+principal Kitaev.SpectralGap.Data.resolve
+additional Kitaev.AxisChange.all_levels
+additional Kitaev.Claim.axis_symmetry
+additional Kitaev.Claim.open_window
+additional Kitaev.Claim.FiniteBand.upper_error
+additional Kitaev.Claim.Phase.upper_plane
+additional Kitaev.Clustering.tori
+additional Kitaev.Clustering.OnPlane.at_infinity
+additional Kitaev.Clustering.OnPlane.exponential
+additional Kitaev.Claim.Phase.clusters
+additional Kitaev.Claim.Phase.structure_factors
+additional Kitaev.Claim.near_fourth
+additional Kitaev.Claim.Boundary.Control.quartic
+additional Kitaev.Claim.Boundary.Control.below
+additional Kitaev.Claim.Boundary.Branches.weak
+additional Kitaev.Claim.Boundary.Branches.lower
+additional Kitaev.Claim.Boundary.Branches.upper
+additional Kitaev.Claim.Boundary.Branches.gap
+additional Kitaev.Claim.Boundary.asymmetric
+additional Kitaev.Claim.Boundary.Control.ray_approach
+additional Kitaev.Claim.Boundary.MagneticRange.ray_phase
+additional Kitaev.Claim.Boundary.MagneticRange.ray_gap
+additional Kitaev.Thermal.Slow.cap
+additional Kitaev.Thermal.slow_band
+additional Kitaev.Thermal.slow_cluster
+additional Kitaev.Thermal.Drive.stopped
+additional Kitaev.WeakSpin.Chosen.spatial_band
+additional Kitaev.WeakSpin.Chosen.profile_transport
+additional Kitaev.WeakSpin.Chosen.profile_limit
+additional Kitaev.WeakSpin.Chosen.spatial
+additional Kitaev.Claim.spatial_mixed
+additional Kitaev.Claim.spatial_magnetic
+additional Kitaev.Claim.compact_sector
+additional Kitaev.Claim.compact_directions
+Solution audited all 14992 logical declarations, including 11692 theorems and 2849 definitions.
+Solution implementation helpers outside the logical closure: 56 recursive, 3 constructor indices.
+Challenge model audited all 366 logical declarations, including 71 theorems and 275 definitions.
+Challenge model implementation helpers outside the logical closure: 5 recursive, 1 constructor indices.
+Independent statement slot is absent from Solution.
+Compared the full theorem and its transitive statement dependencies, with no definition holes.
+Local diagnostic only. The separate Lake Comparator run replays the exported proof.

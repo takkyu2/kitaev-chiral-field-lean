@@ -1,0 +1,13 @@
+Installed PalomarSubmission source inspection, PyYAML 6.0.1
+5671baebca65422b9d2d7f76f623aa7c7475f236ffd2d68d1eecef04a333cc9e scripts/verify_submission.py
+264b7da57bd099b7cd4da15b580b32978671a60b8b396c60920f584176224cc3 scripts/submission_contract.py
+971950a45500ad8ba8c9061eb51716bc1c38f411ff877c447b6de527b23d2c6d scripts/source_requirements.py
+ec6dd967f0c48435dbf2f5ae7d84920f21051751250f0169c9e6f925f5cddfe1 checker-revisions.json
+v0.4 original substantive-development
+{'arxiv': ['math-ph', 'cond-mat.str-el'], 'msc2020': ['82B10', '82B20']}
+['Kitaev.theorem_I'] ['propext', 'Classical.choice', 'Quot.sound']
+LICENSE cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+Lean v4.36.0 con-ron v4.37.0-rc2 ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+9 pinned packages leanprover-community/mathlib4 fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+1087 Lean modules. Challenge imports Mathlib
+Static checks passed.
